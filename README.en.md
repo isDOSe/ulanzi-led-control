@@ -17,7 +17,7 @@ One button, one color. No phone app, no account, no cloud.</p>
 </p>
 
 <p>
-  <img alt="Version 0.1.2" src="https://img.shields.io/badge/version-0.1.2-00C7BE?style=flat-square" />
+  <img alt="Version 0.1.3" src="https://img.shields.io/badge/version-0.1.3-00C7BE?style=flat-square" />
   <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-FFB020?style=flat-square" />
   <img alt="Windows 10/11" src="https://img.shields.io/badge/platform-Windows%2010%2F11-16161D?style=flat-square" />
   <img alt="Ulanzi Studio 3.4+" src="https://img.shields.io/badge/Ulanzi%20Studio-3.4%2B-16161D?style=flat-square" />
@@ -30,7 +30,7 @@ One button, one color. No phone app, no account, no cloud.</p>
 </div>
 
 > [!NOTE]
-> **Beta 0.1.2** — protocol, BLE services and writes verified against a real
+> **Beta 0.1.3** — protocol, BLE services and writes verified against a real
 > lamp (`LEDBLE-00-D80E`, `ffe0/ffe1`, `write-without-response`). Gesture and
 > latency validation on the D200H is still open. See
 > [`docs/TESTING.md`](docs/TESTING.md) (Spanish).
@@ -95,7 +95,7 @@ searching, **red** error.
 
 ### From the ZIP
 
-1. Download `com.dose.ledcontrol.ulanziPlugin-0.1.2.zip` from
+1. Download `com.dose.ledcontrol.ulanziPlugin-0.1.3.zip` from
    [Releases](https://github.com/isDOSe/ulanzi-led-control/releases/latest).
 2. Extract the `com.dose.ledcontrol.ulanziPlugin` folder into
    `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`.

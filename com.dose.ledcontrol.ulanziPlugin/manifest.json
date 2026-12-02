@@ -5,7 +5,7 @@
   "Icon": "assets/icons/pluginIcon.svg",
   "Category": "LED Control",
   "CategoryIcon": "assets/icons/categoryIcon.svg",
-  "Version": "0.1.2",
+  "Version": "0.1.3",
   "UUID": "com.dose.ledcontrol.deck",
   "Type": "JavaScript",
   "CodePath": "plugin/app.js",

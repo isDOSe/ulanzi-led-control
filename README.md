@@ -17,7 +17,7 @@ Un botón, un color. Sin abrir apps, sin cuenta, sin nube.</p>
 </p>
 
 <p>
-  <img alt="Versión 0.1.2" src="https://img.shields.io/badge/version-0.1.2-00C7BE?style=flat-square" />
+  <img alt="Versión 0.1.3" src="https://img.shields.io/badge/version-0.1.3-00C7BE?style=flat-square" />
   <img alt="Licencia MIT" src="https://img.shields.io/badge/license-MIT-FFB020?style=flat-square" />
   <img alt="Windows 10/11" src="https://img.shields.io/badge/platform-Windows%2010%2F11-16161D?style=flat-square" />
   <img alt="Ulanzi Studio 3.4+" src="https://img.shields.io/badge/Ulanzi%20Studio-3.4%2B-16161D?style=flat-square" />
@@ -30,7 +30,7 @@ Un botón, un color. Sin abrir apps, sin cuenta, sin nube.</p>
 </div>
 
 > [!NOTE]
-> **Beta 0.1.2** — protocolo, servicios BLE y escritura verificados contra una
+> **Beta 0.1.3** — protocolo, servicios BLE y escritura verificados contra una
 > lámpara real (`LEDBLE-00-D80E`, `ffe0/ffe1`, `write-without-response`). La
 > validación de gestos y latencia en el D200H sigue abierta. Ver
 > [`docs/TESTING.md`](docs/TESTING.md).
@@ -93,7 +93,7 @@ está caído. La tecla de ajustes muestra el estado en vivo: **verde** conectado
 
 ### Desde el ZIP
 
-1. Descarga `com.dose.ledcontrol.ulanziPlugin-0.1.2.zip` desde
+1. Descarga `com.dose.ledcontrol.ulanziPlugin-0.1.3.zip` desde
    [Releases](https://github.com/isDOSe/ulanzi-led-control/releases/latest).
 2. Descomprime la carpeta `com.dose.ledcontrol.ulanziPlugin` en
    `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`.

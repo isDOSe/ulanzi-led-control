@@ -281,7 +281,7 @@ function composeBanner3() {
       <img src="${svgFile('pluginIcon')}" style="width:58px;height:58px">
       <div>
         <div style="font-size:18px;font-weight:700">DOSe LED Control</div>
-        <div style="font-size:14px;color:#9aa1b0;margin-top:3px">Búscalo en Ulanzi Studio · Windows 10/11 · v0.1.2</div>
+        <div style="font-size:14px;color:#9aa1b0;margin-top:3px">Búscalo en Ulanzi Studio · Windows 10/11 · v0.1.3</div>
       </div>
       <div style="margin-left:auto;color:#00C7BE;font-weight:700;font-size:15px">www.isdose.com</div>
     </div>

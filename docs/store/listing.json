@@ -3,7 +3,7 @@
   "author": "Ernesto Flames \"DOSe\"",
   "website": "https://www.isdose.com",
   "support": "https://www.isdose.com",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "category": "Tools",
   "systems": ["Windows 10", "Windows 11"],
   "devices": ["D200", "D200H", "D200X"],
@@ -37,6 +37,6 @@
       "assets/screenshot-3-2196x1464.png"
     ]
   },
-  "package": "../dist/com.dose.ledcontrol.ulanziPlugin-0.1.2.zip",
+  "package": "../dist/com.dose.ledcontrol.ulanziPlugin-0.1.3.zip",
   "note": "Metadatos de referencia para la ficha del UGC. El formulario oficial es la fuente de verdad; no es un formato de subida de Ulanzi."
 }

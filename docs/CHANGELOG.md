@@ -3,6 +3,16 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 Versionado [SemVer](https://semver.org/lang/es/).
 
+## [0.1.3] — 2026-12-01
+
+### Corregido
+
+- **Seguridad (`ws` 8.23.1)**: la dependencia `ws` pasa de 8.22.0 a 8.23.1
+  para corregir [CVE-2026-140009](https://avd.aquasec.com/nvd/cve-2026-140009)
+  (agotamiento de memoria por respuestas Pong sin límite, severidad alta). El
+  ZIP distribuido incluye la versión parcheada; no hay cambios de
+  comportamiento en el plugin.
+
 ## [0.1.2] — 2026-10-21
 
 ### Corregido

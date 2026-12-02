@@ -1,6 +1,6 @@
 {
   "name": "ulanzi-led-control",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Ulanzi D200H plugin that controls a BLE RGB LED lamp (color keys, power, brightness, settings with BLE scan).",
   "author": "Ernesto Flames (DOSe) <https://www.isdose.com>",
