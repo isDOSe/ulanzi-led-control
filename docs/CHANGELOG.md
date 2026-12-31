@@ -3,6 +3,24 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 Versionado [SemVer](https://semver.org/lang/es/).
 
+## [0.1.4] — 2026-12-31
+
+### Corregido
+
+- **Seguridad (`ws` 8.23.4)**: actualiza `ws` de 8.23.1 a 8.23.4 para corregir
+  cuatro avisos de severidad alta pendientes sobre 8.23.1:
+  [GHSA-rx28-c24h-x234](https://github.com/advisories/GHSA-rx28-c24h-x234)
+  (agotamiento de memoria por buffers retenidos),
+  [GHSA-w7p6-25gg-jppr](https://github.com/advisories/GHSA-w7p6-25gg-jppr)
+  (TypeError no capturado al parsear frames),
+  [GHSA-8862-65x6-997w](https://github.com/advisories/GHSA-8862-65x6-997w)
+  (descompresión no abortada tras superar el límite) y
+  [GHSA-25qv-j4h4-x525](https://github.com/advisories/GHSA-25qv-j4h4-x525)
+  (bloqueo del event loop al parsear frames). También incluye el arreglo de
+  [CVE-2026-140009](https://avd.aquasec.com/nvd/cve-2026-140009) ya presente
+  desde 0.1.3. El ZIP distribuido incluye la versión parcheada; no hay cambios
+  de comportamiento en el plugin.
+
 ## [0.1.3] — 2026-12-01
 
 ### Corregido

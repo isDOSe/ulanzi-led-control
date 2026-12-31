@@ -1,7 +1,7 @@
 # Store listing — DOSe LED Control (EN)
 
 Copy and paste into **Ulanzi Workshop → Upload Works → Plugins**.
-Plugin version: **0.1.3**.
+Plugin version: **0.1.4**.
 
 ## Title
 
@@ -52,7 +52,7 @@ Ernesto Flames “DOSe” — https://www.isdose.com
 | Field | Value |
 |---|---|
 | Category | Tools |
-| Version | 0.1.3 |
+| Version | 0.1.4 |
 | System | Windows 10 / 11 |
 | Devices | D200, D200H, D200X (keypad) |
 | Languages | Spanish, English |
